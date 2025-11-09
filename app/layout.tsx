@@ -16,7 +16,7 @@ const martinMono = Martian_Mono({
 
 export const metadata: Metadata = {
   title: "DEvents",
-  description: "The Hub fro every Event You Mustn't Miss",
+  description: "The Hub for every Event You Mustn't Miss",
 };
 
 export default function RootLayout({
